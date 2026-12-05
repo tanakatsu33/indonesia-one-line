@@ -2,4 +2,4 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/tanakatsu33/indonesia-one-line/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 [![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/tanakatsu33/indonesia-one-line/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
-A one-line celebration of Indonesia’s volcanoes, manta rays, and rendang. Run `main.ts` with Node.js 22 to write the validated entry to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default: `/output`).
+A one-line portrait of Indonesia around a shared table: rendang, sate, sambal, and strangers asking for more rice. Run `main.ts` with Node.js 22 to write the validated entry to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default: `/output`).
